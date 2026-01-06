@@ -1,0 +1,21 @@
+# 隐藏文件和文件夹
+.*
+!.gitignore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE 和编辑器
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+
+# 环境和配置
+.env
+.env.*
+
